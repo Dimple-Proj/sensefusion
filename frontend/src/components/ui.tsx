@@ -36,12 +36,12 @@ export function Panel({ title, right, children, className }: { title?: ReactNode
   return (
     <section className={clsx("panel flex flex-col", className)}>
       {(title || right) && (
-        <header className="flex items-center justify-between gap-2 border-b border-ink-700/70 px-3 py-2">
+        <header className="flex items-center justify-between gap-2 border-b border-white/[0.05] px-4 py-2.5">
           <h2 className="panel-title">{title}</h2>
           <div className="flex items-center gap-2">{right}</div>
         </header>
       )}
-      <div className="flex-1 p-3">{children}</div>
+      <div className="flex-1 p-4">{children}</div>
     </section>
   );
 }

@@ -27,7 +27,7 @@ export default function Inference() {
   return (
     <>
       <PageHeader title="Inference & Uncertainty" sub="What the system observes, what it infers, what it cannot know — and how sure it is" right={<ControlBar />} />
-      <div className="grid grid-cols-12 gap-4 p-6">
+      <div className="grid grid-cols-12 gap-5 px-8 py-6">
         <div className="col-span-12"><DecisionCard f={f} /></div>
         {f.fusion.decision !== "CONFIDENT" && (
           <div className={`col-span-12 flex items-start gap-2 rounded-md border p-3 text-xs ${DECISION_STYLE[f.fusion.decision].cls}`}>

@@ -15,14 +15,14 @@ export default function Dashboard() {
   return (
     <>
       <PageHeader title="Operations Dashboard" sub="Overall machine state, sensor health and live alerts" right={<ControlBar />} />
-      <div className="grid grid-cols-12 gap-4 p-6">
+      <div className="grid grid-cols-12 gap-5 px-8 py-6">
         <div className="col-span-12 xl:col-span-8"><DecisionCard f={f} /></div>
         <Panel className="col-span-12 xl:col-span-4" title="Sensor availability">
           <div className="grid grid-cols-3 gap-2 text-center">
             {MODALITIES.map((m) => {
               const s = f.sensors[m];
               return (
-                <div key={m} className="rounded-md border border-ink-700 bg-ink-850 p-2">
+                <div key={m} className="rounded-lg border border-white/[0.06] bg-white/[0.03] p-2.5">
                   <div className="text-[10px] uppercase text-slate-500">{m}</div>
                   <div className={s.present ? "text-emerald-300" : "text-rose-300"}>{s.present ? "online" : "offline"}</div>
                   <div className="num text-[10px] text-slate-400">rel {pct(s.reliability)}</div>

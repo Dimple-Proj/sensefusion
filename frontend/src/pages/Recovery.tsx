@@ -46,7 +46,7 @@ export default function Recovery() {
   return (
     <>
       <PageHeader title="Recovery Laboratory" sub="Reconnected sensors are validated, recalibrated and re-integrated gradually — never trusted blindly" right={<ControlBar />} />
-      <div className="grid grid-cols-12 gap-4 p-6">
+      <div className="grid grid-cols-12 gap-5 px-8 py-6">
         <Panel className="col-span-12" title="Controlled recovery experiments" right={
           <label className="flex items-center gap-2 text-xs text-slate-300" title="A/B: blind reintegration trusts a reconnected sensor immediately">
             <span className={validated ? "text-emerald-300" : "text-rose-300"}>{validated ? "Validated reintegration" : "Blind trust (baseline)"}</span>

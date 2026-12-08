@@ -42,7 +42,7 @@ export default function Benchmarks() {
     });
   }, [b, group]);
 
-  if (err) return <><PageHeader title="Benchmark Laboratory" sub="" /><div className="p-6"><Empty>No benchmark results yet ({err}). Run <code className="mx-1">python scripts/run_benchmark.py</code></Empty></div></>;
+  if (err) return <><PageHeader title="Benchmark Laboratory" sub="" /><div className="px-8 py-6"><Empty>No benchmark results yet ({err}). Run <code className="mx-1">python scripts/run_benchmark.py</code></Empty></div></>;
   if (!b) return <><PageHeader title="Benchmark Laboratory" sub="" /><Empty>Loading results…</Empty></>;
 
   const groups = Object.keys(b.groups);
@@ -64,7 +64,7 @@ export default function Benchmarks() {
     <>
       <PageHeader title="Benchmark Laboratory" sub={`Held-out test split · ${b.n_test_per_scenario} samples/scenario · seeds ${b.seeds.join(", ")} · generated ${b.generated_at}`}
         right={<Pill className="border-cyan-500/40 text-cyan-200">all numbers from experiments/results/*.json</Pill>} />
-      <div className="grid grid-cols-12 gap-4 p-6">
+      <div className="grid grid-cols-12 gap-5 px-8 py-6">
         <Panel className="col-span-12" title="Accuracy by failure group (mean over scenarios in group; mean ± std over seeds)">
           <div className="overflow-x-auto">
             <table className="w-full text-xs">

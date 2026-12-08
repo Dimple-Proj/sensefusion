@@ -77,7 +77,7 @@ export default function Monitor() {
   return (
     <>
       <PageHeader title="Multimodal Sensor Monitor" sub="Raw incoming data, extracted features, measured quality, reliability and fusion contribution per modality" right={<ControlBar />} />
-      <div className="grid grid-cols-12 gap-4 p-6">
+      <div className="grid grid-cols-12 gap-5 px-8 py-6">
         {MODALITIES.map((m) => <SensorPanel key={m} m={m} s={f.sensors[m]} />)}
       </div>
     </>

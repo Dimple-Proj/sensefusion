@@ -114,7 +114,7 @@ export default function Battlefield() {
   return (
     <>
       <PageHeader title="Sensor Failure Battlefield" sub="Break the sensors. Watch the system re-weight evidence, admit uncertainty and recover." right={<ControlBar />} />
-      <div className="space-y-4 p-6">
+      <div className="space-y-5 px-8 py-6">
         <div className="panel flex flex-wrap items-center gap-2 p-3">
           <span className="panel-title mr-2">Scenarios</span>
           {system && Object.entries(system.scenarios).map(([k, t]) => (

@@ -9,3 +9,5 @@ experiments/*.sqlite3
 .env
 .env.*
 !.env.example
+presentation/build/node_modules/
+presentation/build/package-lock.json
