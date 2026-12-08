@@ -1,0 +1,21 @@
+[vision] features ready (0s) input=(4200, 64, 64)
+  [vision] member 0: val_loss=-1.174 val_acc=0.769 (526s)
+  [vision] member 1: val_loss=-1.414 val_acc=0.801 (463s)
+  [vision] member 2: val_loss=-1.232 val_acc=0.772 (594s)
+  [vision] member 3: val_loss=-1.319 val_acc=0.785 (608s)
+  [vision] member 4: val_loss=-0.371 val_acc=0.609 (529s)
+[vision] VAL acc=0.790 f1=0.783 nll=0.691 ece=0.159 latent_r2=[0.28769999742507935, 0.8867999911308289, 0.8403000235557556, 0.9300000071525574, 0.8568999767303467]
+[audio] features ready (0s) input=(4200, 64, 47)
+  [audio] member 0: val_loss=-1.842 val_acc=0.895 (618s)
+  [audio] member 1: val_loss=-1.876 val_acc=0.906 (195s)
+  [audio] member 2: val_loss=-1.842 val_acc=0.895 (329s)
+  [audio] member 3: val_loss=-1.821 val_acc=0.894 (177s)
+  [audio] member 4: val_loss=-1.850 val_acc=0.906 (139s)
+[audio] VAL acc=0.904 f1=0.902 nll=0.274 ece=0.044 latent_r2=[0.9483000040054321, 0.9524999856948853, 0.948199987411499, 0.732200026512146, 0.8603000044822693]
+[vibration] features ready (0s) input=(4200, 18)
+  [vibration] member 0: val_loss=-2.456 val_acc=0.816 (11s)
+  [vibration] member 1: val_loss=-2.472 val_acc=0.823 (10s)
+  [vibration] member 2: val_loss=-2.470 val_acc=0.826 (11s)
+  [vibration] member 3: val_loss=-2.464 val_acc=0.829 (21s)
+  [vibration] member 4: val_loss=-2.460 val_acc=0.828 (22s)
+[vibration] VAL acc=0.826 f1=0.824 nll=0.365 ece=0.037 latent_r2=[0.9800999760627747, 0.9890000224113464, 0.9857000112533569, 0.1712999939918518, 0.991599977016449]

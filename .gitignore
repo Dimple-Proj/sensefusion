@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+frontend/dist/
+datasets/generated/
+experiments/artifacts/
+experiments/*.sqlite3
+.env
+.env.*
+!.env.example

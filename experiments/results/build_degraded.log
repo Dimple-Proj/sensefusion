@@ -1,0 +1,55 @@
+fusion_train 4s
+val 5s
+calib 6s
+clean 7s
+missing:vision 7s
+missing:audio 8s
+missing:vibration 8s
+missing:vision+audio 9s
+missing:vision+vibration 9s
+missing:audio+vibration 9s
+missing:all 10s
+noise:vision 10s
+noise:audio 11s
+noise:vibration 11s
+drift:vision 11s
+drift:audio 12s
+drift:vibration 12s
+stuck:vision 47s
+stuck:audio 114s
+stuck:vibration 201s
+saturation:vision 290s
+saturation:audio 385s
+saturation:vibration 476s
+D:\Specto\sensefusion\backend\app\reliability\quality.py:79: RuntimeWarning: Mean of empty slice
+  top_rows = data[0:9, :]
+D:\Specto\sensefusion\backend\app\reliability\quality.py:80: RuntimeWarning: All-NaN slice encountered
+  ok = ~np.isnan(top_rows).all(axis=1)          # rows with at least one valid pixel
+burst_missing:vision 543s
+burst_missing:audio 651s
+burst_missing:vibration 740s
+random_missing:vision 868s
+random_missing:audio 970s
+random_missing:vibration 1023s
+delay:vision 1102s
+delay:audio 1173s
+delay:vibration 1252s
+combo:missing_vision+noise_audio 1309s
+combo:missing_audio+drift_vibration 1362s
+combo:drift_vision+missing_vibration 1402s
+combo:noise_all 1470s
+gradual:noise_audio@0.2 1544s
+gradual:drift_vision@0.2 1625s
+gradual:noise_audio@0.4 1704s
+gradual:drift_vision@0.4 1779s
+gradual:noise_audio@0.6 1856s
+gradual:drift_vision@0.6 1925s
+gradual:noise_audio@0.8 1996s
+gradual:drift_vision@0.8 2073s
+gradual:noise_audio@1.0 2149s
+gradual:drift_vision@1.0 2228s
+D:\Specto\sensefusion\backend\app\reliability\quality.py:79: RuntimeWarning: Mean of empty slice
+  top_rows = data[0:9, :]
+D:\Specto\sensefusion\backend\app\reliability\quality.py:80: RuntimeWarning: All-NaN slice encountered
+  ok = ~np.isnan(top_rows).all(axis=1)          # rows with at least one valid pixel
+random_mixed 2296s

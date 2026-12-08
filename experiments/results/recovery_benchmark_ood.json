@@ -1,0 +1,1147 @@
+{
+ "generated_at": "2026-12-08 12:10:15",
+ "seed": 0,
+ "runs": 8,
+ "suite": "ood",
+ "protocol": {
+  "warmup_ticks": 20,
+  "outage_ticks": 30,
+  "eval_ticks": 30,
+  "tick_s": 0.5
+ },
+ "description": "Paired runs (identical trajectories & sensor noise). Metrics over the 30 ticks (15 s) after reconnection. Confident-error rate = share of ticks with a CONFIDENT but wrong decision. False-alarm rate = confident abnormal call while the machine is normal (normal-condition runs only). Time to full trust is censored at the window.",
+ "rows": [
+  {
+   "scenario": "camera returns cross-wired",
+   "policy": "validated",
+   "n_runs": 8,
+   "accuracy_after": {
+    "mean": 0.9375,
+    "std": 0.15059406173077156,
+    "n": 8
+   },
+   "confident_error_rate": {
+    "mean": 0.025,
+    "std": 0.07071067811865477,
+    "n": 8
+   },
+   "false_alarm_rate": {
+    "mean": 0.05,
+    "std": 0.1,
+    "n": 4
+   },
+   "time_to_full_trust_s": {
+    "mean": 15.0,
+    "std": 0.0,
+    "n": 8
+   }
+  },
+  {
+   "scenario": "camera returns cross-wired",
+   "policy": "blind",
+   "n_runs": 8,
+   "accuracy_after": {
+    "mean": 0.75,
+    "std": 0.30131984799155,
+    "n": 8
+   },
+   "confident_error_rate": {
+    "mean": 0.22083333333333333,
+    "std": 0.2799872446074234,
+    "n": 8
+   },
+   "false_alarm_rate": {
+    "mean": 0.05,
+    "std": 0.06382847385042255,
+    "n": 4
+   },
+   "time_to_full_trust_s": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 8
+   }
+  },
+  {
+   "scenario": "microphone returns cross-wired",
+   "policy": "validated",
+   "n_runs": 8,
+   "accuracy_after": {
+    "mean": 1.0,
+    "std": 0.0,
+    "n": 8
+   },
+   "confident_error_rate": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 8
+   },
+   "false_alarm_rate": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 4
+   },
+   "time_to_full_trust_s": {
+    "mean": 15.0,
+    "std": 0.0,
+    "n": 8
+   }
+  },
+  {
+   "scenario": "microphone returns cross-wired",
+   "policy": "blind",
+   "n_runs": 8,
+   "accuracy_after": {
+    "mean": 0.4625,
+    "std": 0.43110691783265853,
+    "n": 8
+   },
+   "confident_error_rate": {
+    "mean": 0.49583333333333335,
+    "std": 0.44487826050130463,
+    "n": 8
+   },
+   "false_alarm_rate": {
+    "mean": 0.65,
+    "std": 0.443471156521669,
+    "n": 4
+   },
+   "time_to_full_trust_s": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 8
+   }
+  },
+  {
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "validated",
+   "n_runs": 8,
+   "accuracy_after": {
+    "mean": 0.9958333333333333,
+    "std": 0.01178511301977579,
+    "n": 8
+   },
+   "confident_error_rate": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 8
+   },
+   "false_alarm_rate": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 4
+   },
+   "time_to_full_trust_s": {
+    "mean": 13.375,
+    "std": 4.596194077712559,
+    "n": 8
+   }
+  },
+  {
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "blind",
+   "n_runs": 8,
+   "accuracy_after": {
+    "mean": 0.525,
+    "std": 0.3898514165475444,
+    "n": 8
+   },
+   "confident_error_rate": {
+    "mean": 0.4083333333333333,
+    "std": 0.3624213105616257,
+    "n": 8
+   },
+   "false_alarm_rate": {
+    "mean": 0.45833333333333337,
+    "std": 0.2740302767808561,
+    "n": 4
+   },
+   "time_to_full_trust_s": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 8
+   }
+  },
+  {
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "validated",
+   "n_runs": 8,
+   "accuracy_after": {
+    "mean": 0.9333333333333333,
+    "std": 0.15013221686128048,
+    "n": 8
+   },
+   "confident_error_rate": {
+    "mean": 0.025,
+    "std": 0.07071067811865477,
+    "n": 8
+   },
+   "false_alarm_rate": {
+    "mean": 0.05,
+    "std": 0.1,
+    "n": 4
+   },
+   "time_to_full_trust_s": {
+    "mean": 15.0,
+    "std": 0.0,
+    "n": 8
+   }
+  },
+  {
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "blind",
+   "n_runs": 8,
+   "accuracy_after": {
+    "mean": 0.9333333333333333,
+    "std": 0.18856180831641267,
+    "n": 8
+   },
+   "confident_error_rate": {
+    "mean": 0.05416666666666667,
+    "std": 0.15320646925708528,
+    "n": 8
+   },
+   "false_alarm_rate": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 4
+   },
+   "time_to_full_trust_s": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 8
+   }
+  },
+  {
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "validated",
+   "n_runs": 8,
+   "accuracy_after": {
+    "mean": 0.9958333333333333,
+    "std": 0.01178511301977579,
+    "n": 8
+   },
+   "confident_error_rate": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 8
+   },
+   "false_alarm_rate": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 4
+   },
+   "time_to_full_trust_s": {
+    "mean": 15.0,
+    "std": 0.0,
+    "n": 8
+   }
+  },
+  {
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "blind",
+   "n_runs": 8,
+   "accuracy_after": {
+    "mean": 1.0,
+    "std": 0.0,
+    "n": 8
+   },
+   "confident_error_rate": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 8
+   },
+   "false_alarm_rate": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 4
+   },
+   "time_to_full_trust_s": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 8
+   }
+  }
+ ],
+ "raw": [
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "camera returns cross-wired",
+   "policy": "validated",
+   "run": 0,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "camera returns cross-wired",
+   "policy": "blind",
+   "run": 0,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "camera returns cross-wired",
+   "policy": "validated",
+   "run": 1,
+   "condition": "bearing_wear"
+  },
+  {
+   "accuracy_after": 0.3,
+   "confident_error_rate": 0.6666666666666666,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "camera returns cross-wired",
+   "policy": "blind",
+   "run": 1,
+   "condition": "bearing_wear"
+  },
+  {
+   "accuracy_after": 0.9666666666666667,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "camera returns cross-wired",
+   "policy": "validated",
+   "run": 2,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 0.9333333333333333,
+   "confident_error_rate": 0.06666666666666667,
+   "false_alarm_rate": 0.06666666666666667,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "camera returns cross-wired",
+   "policy": "blind",
+   "run": 2,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "camera returns cross-wired",
+   "policy": "validated",
+   "run": 3,
+   "condition": "imbalance"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "camera returns cross-wired",
+   "policy": "blind",
+   "run": 3,
+   "condition": "imbalance"
+  },
+  {
+   "accuracy_after": 0.9666666666666667,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "camera returns cross-wired",
+   "policy": "validated",
+   "run": 4,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "camera returns cross-wired",
+   "policy": "blind",
+   "run": 4,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "camera returns cross-wired",
+   "policy": "validated",
+   "run": 5,
+   "condition": "lubrication"
+  },
+  {
+   "accuracy_after": 0.3,
+   "confident_error_rate": 0.6333333333333333,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "camera returns cross-wired",
+   "policy": "blind",
+   "run": 5,
+   "condition": "lubrication"
+  },
+  {
+   "accuracy_after": 0.5666666666666667,
+   "confident_error_rate": 0.2,
+   "false_alarm_rate": 0.2,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "camera returns cross-wired",
+   "policy": "validated",
+   "run": 6,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 0.8,
+   "confident_error_rate": 0.13333333333333333,
+   "false_alarm_rate": 0.13333333333333333,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "camera returns cross-wired",
+   "policy": "blind",
+   "run": 6,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "camera returns cross-wired",
+   "policy": "validated",
+   "run": 7,
+   "condition": "overheating"
+  },
+  {
+   "accuracy_after": 0.6666666666666666,
+   "confident_error_rate": 0.26666666666666666,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "camera returns cross-wired",
+   "policy": "blind",
+   "run": 7,
+   "condition": "overheating"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "microphone returns cross-wired",
+   "policy": "validated",
+   "run": 0,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 0.16666666666666666,
+   "confident_error_rate": 0.8,
+   "false_alarm_rate": 0.8,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "microphone returns cross-wired",
+   "policy": "blind",
+   "run": 0,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "microphone returns cross-wired",
+   "policy": "validated",
+   "run": 1,
+   "condition": "bearing_wear"
+  },
+  {
+   "accuracy_after": 0.6666666666666666,
+   "confident_error_rate": 0.23333333333333334,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "microphone returns cross-wired",
+   "policy": "blind",
+   "run": 1,
+   "condition": "bearing_wear"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "microphone returns cross-wired",
+   "policy": "validated",
+   "run": 2,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 0.13333333333333333,
+   "confident_error_rate": 0.8,
+   "false_alarm_rate": 0.8,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "microphone returns cross-wired",
+   "policy": "blind",
+   "run": 2,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "microphone returns cross-wired",
+   "policy": "validated",
+   "run": 3,
+   "condition": "imbalance"
+  },
+  {
+   "accuracy_after": 0.7666666666666667,
+   "confident_error_rate": 0.13333333333333333,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "microphone returns cross-wired",
+   "policy": "blind",
+   "run": 3,
+   "condition": "imbalance"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "microphone returns cross-wired",
+   "policy": "validated",
+   "run": 4,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 0.9666666666666667,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "microphone returns cross-wired",
+   "policy": "blind",
+   "run": 4,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "microphone returns cross-wired",
+   "policy": "validated",
+   "run": 5,
+   "condition": "lubrication"
+  },
+  {
+   "accuracy_after": 0.0,
+   "confident_error_rate": 1.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "microphone returns cross-wired",
+   "policy": "blind",
+   "run": 5,
+   "condition": "lubrication"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "microphone returns cross-wired",
+   "policy": "validated",
+   "run": 6,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 0.0,
+   "confident_error_rate": 1.0,
+   "false_alarm_rate": 1.0,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "microphone returns cross-wired",
+   "policy": "blind",
+   "run": 6,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "microphone returns cross-wired",
+   "policy": "validated",
+   "run": 7,
+   "condition": "overheating"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "microphone returns cross-wired",
+   "policy": "blind",
+   "run": 7,
+   "condition": "overheating"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "validated",
+   "run": 0,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 0.4,
+   "confident_error_rate": 0.4666666666666667,
+   "false_alarm_rate": 0.4666666666666667,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "blind",
+   "run": 0,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "validated",
+   "run": 1,
+   "condition": "bearing_wear"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "blind",
+   "run": 1,
+   "condition": "bearing_wear"
+  },
+  {
+   "accuracy_after": 0.9666666666666667,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "validated",
+   "run": 2,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 0.43333333333333335,
+   "confident_error_rate": 0.5,
+   "false_alarm_rate": 0.5,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "blind",
+   "run": 2,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "validated",
+   "run": 3,
+   "condition": "imbalance"
+  },
+  {
+   "accuracy_after": 0.4,
+   "confident_error_rate": 0.43333333333333335,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "blind",
+   "run": 3,
+   "condition": "imbalance"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "validated",
+   "run": 4,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 0.8666666666666667,
+   "confident_error_rate": 0.1,
+   "false_alarm_rate": 0.1,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "blind",
+   "run": 4,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "validated",
+   "run": 5,
+   "condition": "lubrication"
+  },
+  {
+   "accuracy_after": 0.0,
+   "confident_error_rate": 1.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "blind",
+   "run": 5,
+   "condition": "lubrication"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "validated",
+   "run": 6,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 0.1,
+   "confident_error_rate": 0.7666666666666667,
+   "false_alarm_rate": 0.7666666666666667,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "blind",
+   "run": 6,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 2.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "validated",
+   "run": 7,
+   "condition": "overheating"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns cross-wired",
+   "policy": "blind",
+   "run": 7,
+   "condition": "overheating"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "validated",
+   "run": 0,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "blind",
+   "run": 0,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "validated",
+   "run": 1,
+   "condition": "bearing_wear"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "blind",
+   "run": 1,
+   "condition": "bearing_wear"
+  },
+  {
+   "accuracy_after": 0.9333333333333333,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "validated",
+   "run": 2,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "blind",
+   "run": 2,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "validated",
+   "run": 3,
+   "condition": "imbalance"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "blind",
+   "run": 3,
+   "condition": "imbalance"
+  },
+  {
+   "accuracy_after": 0.9666666666666667,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "validated",
+   "run": 4,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "blind",
+   "run": 4,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "validated",
+   "run": 5,
+   "condition": "lubrication"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "blind",
+   "run": 5,
+   "condition": "lubrication"
+  },
+  {
+   "accuracy_after": 0.5666666666666667,
+   "confident_error_rate": 0.2,
+   "false_alarm_rate": 0.2,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "validated",
+   "run": 6,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "blind",
+   "run": 6,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "validated",
+   "run": 7,
+   "condition": "overheating"
+  },
+  {
+   "accuracy_after": 0.4666666666666667,
+   "confident_error_rate": 0.43333333333333335,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "camera returns attenuated (0.8)",
+   "policy": "blind",
+   "run": 7,
+   "condition": "overheating"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "validated",
+   "run": 0,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "blind",
+   "run": 0,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "validated",
+   "run": 1,
+   "condition": "bearing_wear"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "blind",
+   "run": 1,
+   "condition": "bearing_wear"
+  },
+  {
+   "accuracy_after": 0.9666666666666667,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "validated",
+   "run": 2,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "blind",
+   "run": 2,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "validated",
+   "run": 3,
+   "condition": "imbalance"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "blind",
+   "run": 3,
+   "condition": "imbalance"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "validated",
+   "run": 4,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "blind",
+   "run": 4,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "validated",
+   "run": 5,
+   "condition": "lubrication"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "blind",
+   "run": 5,
+   "condition": "lubrication"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "validated",
+   "run": 6,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": 0.0,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "blind",
+   "run": 6,
+   "condition": "normal"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 15.0,
+   "recalibrated": null,
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "validated",
+   "run": 7,
+   "condition": "overheating"
+  },
+  {
+   "accuracy_after": 1.0,
+   "confident_error_rate": 0.0,
+   "false_alarm_rate": null,
+   "time_to_full_trust_s": 0.0,
+   "recalibrated": false,
+   "scenario": "accelerometer returns attenuated (0.8)",
+   "policy": "blind",
+   "run": 7,
+   "condition": "overheating"
+  }
+ ]
+}

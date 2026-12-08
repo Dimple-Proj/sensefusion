@@ -1,0 +1,12 @@
+building degraded fusion_train / val / calib sets ...
+  done (5s)
+  reliability models fitted (321s)
+  fusion[naive_impute] best val NLL=0.0144
+  fusion[early_masked] best val NLL=0.3164
+  fusion[gated_poe] best val NLL=0.3725
+  fusion[gated_moe_joint] best val NLL=0.3346
+  selection: {"early_masked": 0.309, "gated_poe": 0.3723, "gated_moe_joint": 0.3335, "static_poe": 1.5006, "reliability_poe": 0.5707, "naive_impute": 3.6073} -> early_masked
+  T=1.233 conformal qhat={0: 0.8571428656578064, 1: 0.8760724067687988, 2: 0.6927937269210815, 3: 0.38559722900390625} tau=0.620
+  latent conformal multipliers=[1.5829999446868896, 1.4049999713897705, 1.5470000505447388, 1.7790000438690186, 1.684999942779541]
+system fitted in 667s
+saved D:\Specto\sensefusion\experiments\artifacts\seed_1\system.joblib

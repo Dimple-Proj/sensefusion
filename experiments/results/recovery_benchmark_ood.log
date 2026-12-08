@@ -1,0 +1,12 @@
+camera returns cross-wired                    validated acc=0.938 conf_err=0.025 ttf=15.0s (141s)
+camera returns cross-wired                    blind     acc=0.750 conf_err=0.221 ttf=0.0s (141s)
+microphone returns cross-wired                validated acc=1.000 conf_err=0.000 ttf=15.0s (275s)
+microphone returns cross-wired                blind     acc=0.463 conf_err=0.496 ttf=0.0s (275s)
+accelerometer returns cross-wired             validated acc=0.996 conf_err=0.000 ttf=13.4s (549s)
+accelerometer returns cross-wired             blind     acc=0.525 conf_err=0.408 ttf=0.0s (549s)
+camera returns attenuated (0.8)               validated acc=0.933 conf_err=0.025 ttf=15.0s (857s)
+camera returns attenuated (0.8)               blind     acc=0.933 conf_err=0.054 ttf=0.0s (857s)
+accelerometer returns attenuated (0.8)        validated acc=0.996 conf_err=0.000 ttf=15.0s (1040s)
+accelerometer returns attenuated (0.8)        blind     acc=1.000 conf_err=0.000 ttf=0.0s (1040s)
+saved D:\Specto\sensefusion\experiments\results\recovery_benchmark_ood.json
+EXIT 0

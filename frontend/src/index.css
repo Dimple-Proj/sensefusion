@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { @apply text-slate-200 antialiased; font-feature-settings: "tnum"; }
+.panel { @apply rounded-lg border border-ink-700 bg-ink-900/80; }
+.panel-title { @apply text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-400; }
+.num { @apply font-mono tabular-nums; }
+.hatch { background-image: repeating-linear-gradient(135deg, rgba(245,158,11,.35) 0 4px, transparent 4px 8px); }
+.btn { @apply inline-flex items-center gap-1.5 rounded-md border border-ink-600 bg-ink-800 px-2.5 py-1.5 text-xs font-medium text-slate-200 hover:bg-ink-700 hover:border-ink-500 transition disabled:opacity-40; }
+.btn-danger { @apply border-rose-500/40 bg-rose-500/10 text-rose-200 hover:bg-rose-500/20; }
+.btn-ok { @apply border-emerald-500/40 bg-emerald-500/10 text-emerald-200 hover:bg-emerald-500/20; }
+.react-flow__attribution { display: none; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #2a3646; border-radius: 4px; }

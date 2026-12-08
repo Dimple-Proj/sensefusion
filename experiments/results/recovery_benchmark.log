@@ -1,0 +1,11 @@
+camera returns clean                          validated acc=0.967 conf_err=0.017 ttf=6.1s (326s)
+camera returns clean                          blind     acc=1.000 conf_err=0.000 ttf=0.0s (326s)
+camera returns mis-calibrated (drift 0.6)     validated acc=0.950 conf_err=0.021 ttf=8.2s (737s)
+camera returns mis-calibrated (drift 0.6)     blind     acc=1.000 conf_err=0.000 ttf=0.0s (737s)
+accelerometer returns drifting (drift 0.7)    validated acc=1.000 conf_err=0.000 ttf=10.5s (1322s)
+accelerometer returns drifting (drift 0.7)    blind     acc=1.000 conf_err=0.000 ttf=0.0s (1322s)
+accelerometer returns noisy (noise 0.7)       validated acc=0.996 conf_err=0.000 ttf=15.0s (2015s)
+accelerometer returns noisy (noise 0.7)       blind     acc=0.996 conf_err=0.000 ttf=0.0s (2015s)
+microphone returns clean                      validated acc=1.000 conf_err=0.000 ttf=2.3s (2908s)
+microphone returns clean                      blind     acc=1.000 conf_err=0.000 ttf=0.0s (2908s)
+saved D:\Specto\sensefusion\experiments\results\recovery_benchmark.json
