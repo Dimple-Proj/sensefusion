@@ -27,7 +27,7 @@ The build reads every metric from `experiments/results/benchmark_summary.json`, 
 
 ## Placeholders and illustrative content
 
-* **Placeholder:** the team line on slide 1 (`Team: [Team name] · [Member names]`). Replace it before presenting.
+* **Presenter:** slide 1 credits Dimple Sharma (solo entry). There are no placeholders left.
 * **Real screenshots** of the running app (`assets/screens/`): slide 9 (live signal-flow graph) and slide 12 (Failure Battlefield). They were captured with the camera disconnected and the microphone noisy.
 * **Illustrative (not data):**
   * the sensor/fusion-core diagrams (slides 1, 2, 4, 16);

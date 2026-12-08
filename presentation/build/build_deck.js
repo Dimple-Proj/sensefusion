@@ -235,7 +235,7 @@ async function main() {
   T(s, "The Resilient Multimodal Intelligence Engine", { x: MX, y: 2.95, w: 7, h: 0.5, fontSize: 24, color: C.text });
   T(s, "Intelligence that keeps working when sensors stop.", { x: MX, y: 3.7, w: 6.6, h: 0.45, fontSize: 20, italic: true, color: C.cyan });
   chip(s, MX, 4.6, 1.7, "Thermal vision", C.pink); chip(s, MX + 1.85, 4.6, 1.2, "Audio", C.lav); chip(s, MX + 3.2, 4.6, 1.45, "Vibration", C.sky);
-  T(s, "Team: [Team name]  ·  [Member names]", { x: MX, y: 6.35, w: 6.5, h: 0.35, fontSize: 14, color: C.muted, objectName: "team_placeholder" });
+  T(s, [{ text: "Presented by  ", options: { color: C.muted } }, { text: "Dimple Sharma", options: { bold: true, color: "FFFFFF" } }], { x: MX, y: 6.3, w: 6.5, h: 0.4, fontSize: 16, objectName: "presenter" });
   const cv = await fusionSystem(s, 7.75, 1.45, 1.2, { failed: ["vision"] });
   chip(s, cv.cx - 0.85, cv.cy + cv.coreD / 2 + 0.55, 1.7, "Still operating", C.green, { h: 0.4, fs: 12 });
   s.addNotes("Open with the tagline. Point at the illustration: the camera is offline, yet the engine keeps producing a calibrated decision from the remaining sensors. Replace the team placeholder before presenting.");
@@ -654,7 +654,7 @@ vs ${f3(est[m].naive_maxprob_auroc_predict_correct.mean)} max-softmax`, { x: x +
   s = SH("Closing");
   T(s, "THANK YOU", { x: MX, y: 1.7, w: 7, h: 1.1, fontSize: 60, fontFace: HEAD, color: "FFFFFF", charSpacing: 4 });
   T(s, "Real-world intelligence should not stop when real-world sensors fail.", { x: MX, y: 3.0, w: 6.6, h: 1.0, fontSize: 22, italic: true, color: C.cyan });
-  T(s, "SenseFusion · The Resilient Multimodal Intelligence Engine", { x: MX, y: 4.3, w: 7, h: 0.35, fontSize: 14, bold: true, color: C.text });
+  T(s, "SenseFusion · Dimple Sharma", { x: MX, y: 4.3, w: 7, h: 0.35, fontSize: 14, bold: true, color: C.text });
   T(s, "github.com/Dimple-Proj/sensefusion", { x: MX, y: 4.75, w: 7, h: 0.35, fontSize: 14, color: C.muted, hyperlink: { url: "https://github.com/Dimple-Proj/sensefusion" } });
   chip(s, MX, 5.6, 1.6, "Questions?", C.cyan, { h: 0.46, fs: 15 });
   await fusionSystem(s, 7.75, 1.45, 1.2, { labels: false });
